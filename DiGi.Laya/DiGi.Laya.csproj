@@ -28,7 +28,7 @@
 	<ItemGroup>
 		<!-- DiGi.Core, DiGi.Python and System.Text.Json are the whole dependency set, so a consumer reaching
 		     this library by HintPath has no transitive NuGet package to re-declare. -->
-		<PackageReference Include="System.Text.Json" Version="10.0.9" />
+		<PackageReference Include="System.Text.Json" Version="10.0.16" />
 	</ItemGroup>
 
 	<ItemGroup>
