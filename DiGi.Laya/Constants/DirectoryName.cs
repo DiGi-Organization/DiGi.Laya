@@ -11,7 +11,7 @@ namespace DiGi.Laya.Constants
         public const string Laya = "Laya";
 
         /// <summary>
-        /// The software destination DiGi.Maintenance's DeployLaya.ps1 deploys the Laya runtime package and released checkpoints to: &lt;SOFTWARE_DIRECTORY&gt;\DiGi.Laya\models\&lt;name&gt;.
+        /// The software destination Scripts/DeployLaya.ps1 deploys the Laya runtime package and released checkpoints to: &lt;SOFTWARE_DIRECTORY&gt;\DiGi.Laya\models\&lt;name&gt;.
         /// </summary>
         public const string DiGiLaya = "DiGi.Laya";
 

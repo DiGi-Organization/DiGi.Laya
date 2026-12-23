@@ -59,7 +59,7 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 
 ## DirectoryName\.DiGiLaya Field
 
-The software destination DiGi\.Maintenance's DeployLaya\.ps1 deploys the Laya runtime package and released checkpoints to: \<SOFTWARE\_DIRECTORY\>\\DiGi\.Laya\\models\\\<name\>\.
+The software destination Scripts/DeployLaya\.ps1 deploys the Laya runtime package and released checkpoints to: \<SOFTWARE\_DIRECTORY\>\\DiGi\.Laya\\models\\\<name\>\.
 
 ```csharp
 public const string DiGiLaya = "DiGi.Laya";
